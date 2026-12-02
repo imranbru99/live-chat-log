@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#0b1220"/>
+  <rect x="40" y="36" width="220" height="648" rx="16" fill="#1D4ED8"/>
+  <text x="64" y="92" fill="#fff" font-family="Segoe UI, Arial" font-size="26" font-weight="700">Chatlog</text>
+  <text x="64" y="140" fill="#fff" font-family="Segoe UI, Arial" font-size="18">Chats</text>
+  <text x="300" y="88" fill="#f8fafc" font-family="Segoe UI, Arial" font-size="32" font-weight="700">Live Chat Log</text>
+  <text x="300" y="150" fill="#94a3b8" font-family="Segoe UI, Arial" font-size="18">Summary · Agent · Date</text>
+  <rect x="300" y="250" width="900" height="64" rx="10" fill="#111827"/><text x="324" y="290" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="22">Notes for summar · Agent 1 · 2026-12-02</text><rect x="300" y="328" width="900" height="64" rx="10" fill="#111827"/><text x="324" y="368" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="22">Notes for summar · Agent 2 · 2026-12-03</text><rect x="300" y="406" width="900" height="64" rx="10" fill="#111827"/><text x="324" y="446" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="22">Notes for summar · Agent 3 · 2026-12-04</text><rect x="300" y="484" width="900" height="64" rx="10" fill="#111827"/><text x="324" y="524" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="22">Notes for summar · Agent 4 · 2026-12-05</text>
+</svg>
